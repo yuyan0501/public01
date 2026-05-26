@@ -1,0 +1,37 @@
+{
+  "id": "5155053",
+  "name": "gou",
+  "font_family": "iconfont",
+  "css_prefix_text": "icon-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "1813311",
+      "name": "狗狗",
+      "font_class": "gougou",
+      "unicode": "e721",
+      "unicode_decimal": 59169
+    },
+    {
+      "icon_id": "3890639",
+      "name": "狗狗",
+      "font_class": "gougou1",
+      "unicode": "e620",
+      "unicode_decimal": 58912
+    },
+    {
+      "icon_id": "5163090",
+      "name": "狗",
+      "font_class": "gou",
+      "unicode": "e614",
+      "unicode_decimal": 58900
+    },
+    {
+      "icon_id": "5205031",
+      "name": "狗",
+      "font_class": "gou1",
+      "unicode": "e60d",
+      "unicode_decimal": 58893
+    }
+  ]
+}
